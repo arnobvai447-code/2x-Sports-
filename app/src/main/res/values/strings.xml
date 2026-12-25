@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2X Sports</string>
+    <string name="notification_channel_name">2X Sports Notifications</string>
+    <string name="notification_channel_description">Match room details and app announcements</string>
+</resources>
